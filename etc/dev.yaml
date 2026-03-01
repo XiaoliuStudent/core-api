@@ -1,0 +1,7 @@
+server:
+  addr: ":5001"
+database:
+  dsn: "host=192.168.233.136 user=postgres password=000000 dbname=core port=5432 sslmode=disable"
+  max_idle: 10
+  max_open: 50
+
